@@ -28,7 +28,9 @@ _Then I started a new chat. Again in "Deep Research" mode._
 
 _I would like to capture referral ids passed in a GET call to moodle. The id captured should be temporarily stored, and should be stored into the database when the user enrols into a course. This should work whether the user initially was logged in or not. This is made complicated by the fact that Moodle creates a new session when the user logs in, so please take that into account._
 
-The result was this 20 page essay - https://docs.google.com/document/d/1h6-xIvpEsCRF0UiSyH4863oOE1laAQAWw2T3OpugRio/edit?usp=sharing
+The result was this 20 page essay - 
+
+https://docs.google.com/document/d/1h6-xIvpEsCRF0UiSyH4863oOE1laAQAWw2T3OpugRio/edit?usp=sharing
 
 The main takeaway was to store the data in a cookie instead of $SESSION, since Moodle creates a new session when the user logs in. 
 
