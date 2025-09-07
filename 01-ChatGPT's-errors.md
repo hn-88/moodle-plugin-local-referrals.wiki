@@ -1,4 +1,4 @@
-After the initial conversation, in the Home page of this wiki, further conversations showed up some of ChatGPT's mistakes.
+After the initial conversation, in the [Home page of this wiki](https://github.com/hn-88/moodle-plugin-local-referrals/wiki), further conversations showed up some of ChatGPT's mistakes.
 
 ```
 $plugin->requires  = 2024110700;
